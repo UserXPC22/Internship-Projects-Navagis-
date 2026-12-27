@@ -1,2 +1,2 @@
-# internship-ph
-a repo dedicated for interns
+# Internship-Projects-Navagis-
+Internship Projects @ Navagis, Inc.
