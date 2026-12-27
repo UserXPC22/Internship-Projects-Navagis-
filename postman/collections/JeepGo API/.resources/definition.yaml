@@ -1,0 +1,9 @@
+$kind: collection
+name: JeepGo API
+description: |-
+  Collection for testing the JeepGo API — jeepney routes, stops, and fare calculations
+  including student, senior, and PWD discounts.
+variables:
+  - key: base_url
+    value: 'http://localhost:3000'
+    description: Base URL for the JeepGo API

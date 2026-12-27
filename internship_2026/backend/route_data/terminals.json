@@ -1,0 +1,13 @@
+[
+  {"name": "Ayala Center Cebu Terminal", "area": "Cebu Business Park", "query": "Ayala Center Cebu"},
+  {"name": "SM City Cebu Terminal", "area": "North Reclamation", "query": "SM City Cebu"},
+  {"name": "Cebu IT Park Terminal", "area": "Lahug", "query": "Cebu IT Park"},
+  {"name": "Pit-os Terminal", "area": "Pit-os", "query": "Pit-os, Cebu City"},
+  {"name": "Carbon Public Market", "area": "Carbon", "query": "Carbon Public Market"},
+  {"name": "Colon Street", "area": "Colon", "query": "Colon Obelisk"},
+  {"name": "Fuente Osmeña Circle", "area": "Fuente", "query": "Fuente Osmeña Circle"},
+  {"name": "Guadalupe Church", "area": "Guadalupe", "query": "Guadalupe Church Cebu"},
+  {"name": "Punta Princesa", "area": "Labangon", "location": [10.2891, 123.8735]},
+  {"name": "Parkmall Terminal", "area": "Mandaue", "location": [10.3232, 123.9348]},
+  {"name": "Mandaue City Public Market", "area": "Mandaue", "location": [10.3338, 123.9331]}
+]

@@ -1,0 +1,734 @@
+{
+  "university of san carlos (south campus)": [
+    10.3005366,
+    123.8877569
+  ],
+  "private": [
+    10.2902132,
+    123.8974853
+  ],
+  "j. alcantara st": [
+    10.3001098,
+    123.8906348
+  ],
+  "asian college of technology": [
+    10.2992073,
+    123.8942374
+  ],
+  "e mall": [
+    10.2979837,
+    123.8957074
+  ],
+  "leaon kilat st": [
+    10.2988768,
+    123.895512
+  ],
+  "gaisano capital south": [
+    10.2962117,
+    123.8966358
+  ],
+  "metro colon": [
+    10.2977023,
+    123.9000644
+  ],
+  "colonnade mall": [
+    10.2969242,
+    123.8994763
+  ],
+  "university of the visayas": [
+    10.3225319,
+    123.8988885
+  ],
+  "gaisano main": [
+    10.2977104,
+    123.9015639
+  ],
+  "colon obelisk": [
+    10.2978225,
+    123.903033
+  ],
+  "mabini st": [
+    10.2998823,
+    123.9038302
+  ],
+  "sandiego-yap ancestral house": [
+    10.2992579,
+    123.9039722
+  ],
+  "brgy. parian": [
+    10.2988566,
+    123.9026574
+  ],
+  "a. bonifacio st": [
+    10.2923684,
+    123.9049536
+  ],
+  "d. jakosalem st": [
+    10.3053066,
+    123.8998851
+  ],
+  "p. del rosario st": [
+    10.3008236,
+    123.8886972
+  ],
+  "pier 4": [
+    10.3003043,
+    123.910779
+  ],
+  "sergio osmena blvd": [
+    10.3015489,
+    123.9101472
+  ],
+  "v. sotto st": [
+    10.2984357,
+    123.9071605
+  ],
+  "pier 3": [
+    10.2981931,
+    123.9090885
+  ],
+  "cebu mactan ferry terminal": [
+    10.3137415,
+    123.9479072
+  ],
+  "c. arellano blvd": [
+    10.3000257,
+    123.910583
+  ],
+  "pier 2": [
+    10.2953235,
+    123.9079738
+  ],
+  "gorordo ave": [
+    10.3172026,
+    123.899963
+  ],
+  "royal concourse": [
+    10.3033442,
+    123.8930258
+  ],
+  "philhealth": [
+    10.3185618,
+    123.9003206
+  ],
+  "golden peak hotel": [
+    10.3185518,
+    123.9003671
+  ],
+  "up (lahug)": [
+    10.3249695,
+    123.8986822
+  ],
+  "lahug brgy. hall": [
+    10.3242559,
+    123.8985336
+  ],
+  "the church of christ of latter day saints temple": [
+    10.327621,
+    123.8987019
+  ],
+  "corner sudlon": [
+    10.3698252,
+    123.8370362
+  ],
+  "jy square mall": [
+    10.3307903,
+    123.8982846
+  ],
+  "guadalupe church": [
+    10.3120172,
+    123.882544
+  ],
+  "v. rama ave": [
+    10.3185029,
+    123.8848218
+  ],
+  "crown regency residences": [
+    10.3242633,
+    123.8828849
+  ],
+  "fooda saversmart (guadalupe branch) -corner banawa": [
+    10.3236486,
+    123.884024
+  ],
+  "cebu provincial capitol": [
+    10.3162943,
+    123.8900103
+  ],
+  "bo's coffee (jones ave.)": [
+    10.3145572,
+    123.8911773
+  ],
+  "cebu doctors university (jones ave.)": [
+    10.3144626,
+    123.8919345
+  ],
+  "ayala center cebu": [
+    10.3178116,
+    123.904585
+  ],
+  "cabantan st": [
+    10.3223076,
+    123.9049404
+  ],
+  "juan luna avenue (mabolo)": [
+    10.3120867,
+    123.9165215
+  ],
+  "mabolo church": [
+    10.3146322,
+    123.9138482
+  ],
+  "sm city cebu puj terminal sm terminal": [
+    10.3105862,
+    123.9180581
+  ],
+  "ayala center terminal": [
+    10.3188432,
+    123.9037362
+  ],
+  "asilo": [
+    10.3151185,
+    123.9018014
+  ],
+  "fooda mango": [
+    10.3236486,
+    123.884024
+  ],
+  "mango avenue": [
+    10.3100181,
+    123.8947345
+  ],
+  "fuente circle": [
+    10.3099725,
+    123.8924812
+  ],
+  "vicente sotto hospital": [
+    10.3087931,
+    123.8916515
+  ],
+  "b. rodriguez st": [
+    10.3079866,
+    123.8877766
+  ],
+  "v. rama avenue. corner banawa": [
+    10.3159086,
+    123.8852423
+  ],
+  "prc (professional regulations commission)": [
+    10.318233,
+    123.9199328
+  ],
+  "fooda (guadalupe branch)": [
+    10.3236486,
+    123.884024
+  ],
+  "fooda saversmart": [
+    10.3236486,
+    123.884024
+  ],
+  "guadalupe brgy. hall": [
+    10.3228558,
+    123.8841959
+  ],
+  "prc": [
+    10.3175148,
+    123.8851477
+  ],
+  "r. duterte st": [
+    10.3140969,
+    123.8808476
+  ],
+  "m. velez st": [
+    10.3160725,
+    123.8861315
+  ],
+  "don gil garcia st": [
+    10.3165497,
+    123.8899929
+  ],
+  "don jose avila st": [
+    10.3142539,
+    123.8898536
+  ],
+  "osmena blvd.(jones ave)": [
+    10.3081843,
+    123.893621
+  ],
+  "cebu doctors hospital": [
+    10.3140124,
+    123.891565
+  ],
+  "fuente osmena circle": [
+    10.3104861,
+    123.8929432
+  ],
+  "robinsons place fuente": [
+    10.3094528,
+    123.8939205
+  ],
+  "crown regency hotel & suites": [
+    10.3080023,
+    123.8942138
+  ],
+  "cebu city sports center": [
+    10.2969205,
+    123.892158
+  ],
+  "abellana sports complex": [
+    10.3005413,
+    123.8952603
+  ],
+  "cebu normal university": [
+    10.3016486,
+    123.8967853
+  ],
+  "sss": [
+    10.3183016,
+    123.8997266
+  ],
+  "gv tower hotel": [
+    10.2975348,
+    123.8973564
+  ],
+  "metro gaisano (colon)": [
+    10.2958106,
+    123.8969371
+  ],
+  "happy mart": [
+    10.2956011,
+    123.897214
+  ],
+  "plaridel st": [
+    10.2954867,
+    123.9009949
+  ],
+  "carbon public market": [
+    10.2920377,
+    123.8978143
+  ],
+  "progreso st": [
+    10.2920616,
+    123.899482
+  ],
+  "tintay": [
+    10.3712797,
+    123.9245736
+  ],
+  "h. abella st": [
+    10.3072435,
+    123.8796662
+  ],
+  "gaisano grand talamban": [
+    10.3661008,
+    123.9137832
+  ],
+  "the family park": [
+    10.3567279,
+    123.9108059
+  ],
+  "gaisano country mall": [
+    10.33965,
+    123.9105413
+  ],
+  "uc (banilad)": [
+    10.3234041,
+    123.9073399
+  ],
+  "arch. reyes ave": [
+    10.3154128,
+    123.9016836
+  ],
+  "mindanao ave": [
+    10.3204321,
+    123.9038555
+  ],
+  "luzon ave": [
+    10.3175132,
+    123.9028886
+  ],
+  "metro ayala": [
+    10.317811,
+    123.9038816
+  ],
+  "gen. echavez st": [
+    10.3099852,
+    123.9036986
+  ],
+  "allson's inn": [
+    10.3097218,
+    123.9037624
+  ],
+  "sikatuna st": [
+    10.302193,
+    123.9020555
+  ],
+  "brgy cogon ramos": [
+    10.3068459,
+    123.8971465
+  ],
+  "ramos public market": [
+    10.3045588,
+    123.8989792
+  ],
+  "university of san carlos main": [
+    10.3000417,
+    123.898765
+  ],
+  "colon st.- gaisano main": [
+    10.2977104,
+    123.9015639
+  ],
+  "v. gullas st": [
+    10.295688,
+    123.8987406
+  ],
+  "ayala terminal": [
+    10.3188432,
+    123.9037362
+  ],
+  "subandako": [
+    10.2934946,
+    123.9018183
+  ],
+  "wireless": [
+    10.2934946,
+    123.9018183
+  ],
+  "san miguel corporation": [
+    10.2932781,
+    123.8851424
+  ],
+  "cicc": [
+    10.2934946,
+    123.9018183
+  ],
+  "guizo": [
+    10.3288839,
+    123.9358231
+  ],
+  "mantuyong": [
+    10.3267273,
+    123.9397347
+  ],
+  "colonnade supermarket": [
+    10.2969292,
+    123.9001253
+  ],
+  "north reclamation area": [
+    10.3118919,
+    123.9212399
+  ],
+  "bir (mandaue)": [
+    10.3237834,
+    123.9255654
+  ],
+  "mandaue city hall": [
+    10.3274247,
+    123.943322
+  ],
+  "saint joseph parish": [
+    10.2620907,
+    123.8381661
+  ],
+  "mandaue colliseum": [
+    10.3237834,
+    123.9255654
+  ],
+  "super metro mandaue": [
+    10.2977023,
+    123.9000644
+  ],
+  "pacific mall": [
+    10.2968036,
+    123.8998867
+  ],
+  "ac cortes ave": [
+    10.3349225,
+    123.940756
+  ],
+  "hi-way": [
+    10.3061264,
+    123.9111675
+  ],
+  "san miguel plant": [
+    10.2644566,
+    123.946673
+  ],
+  "tipolo": [
+    10.3238382,
+    123.8863417
+  ],
+  "subangdako": [
+    10.2934946,
+    123.9018183
+  ],
+  "dela montana st. (pope john paul ave.)": [
+    10.323233,
+    123.9092419
+  ],
+  "cardinal rosales ave": [
+    10.3141806,
+    123.9045789
+  ],
+  "mabolo": [
+    10.3228245,
+    123.9103719
+  ],
+  "san miguel brewery plant": [
+    10.2644566,
+    123.946673
+  ],
+  "maguikay flyover": [
+    10.3344679,
+    123.9388439
+  ],
+  "ibabao (estancia). ibabao (estancia) mandaue colliseum": [
+    10.3351837,
+    123.9435465
+  ],
+  "sb cabahug st": [
+    10.3400072,
+    123.9466192
+  ],
+  "centro mandaue": [
+    10.3274183,
+    123.9421517
+  ],
+  "gaisano grand (centro mandaue)": [
+    10.3284394,
+    123.9420141
+  ],
+  "a. del rosario st": [
+    10.3008236,
+    123.8886972
+  ],
+  "guizo mandaue": [
+    10.3237695,
+    123.9319346
+  ],
+  "cebu business park": [
+    10.3204324,
+    123.9031626
+  ],
+  "cathedral": [
+    10.3168089,
+    123.9002385
+  ],
+  "mj. cuenco ave": [
+    10.3113393,
+    123.9092808
+  ],
+  "nso": [
+    10.2934946,
+    123.9018183
+  ],
+  "museo subgo": [
+    10.3043833,
+    123.9062685
+  ],
+  "imus ave": [
+    10.3021932,
+    123.9021524
+  ],
+  "carreta cemetery": [
+    10.3103742,
+    123.9068001
+  ],
+  "the persimmon": [
+    10.3225319,
+    123.8988885
+  ],
+  "subandaku": [
+    10.2934946,
+    123.9018183
+  ],
+  "innodata": [
+    10.2934946,
+    123.9018183
+  ],
+  "cd seno st": [
+    10.3171669,
+    123.8998374
+  ],
+  "as. fortuna st": [
+    10.343498,
+    123.9128412
+  ],
+  "new mandaue public market": [
+    10.3861683,
+    123.9213462
+  ],
+  "bureau of immigration": [
+    10.3096135,
+    123.9134151
+  ],
+  "st joseph parish": [
+    10.3529894,
+    123.9116536
+  ],
+  "mandaue coliseum": [
+    10.3040061,
+    123.8894832
+  ],
+  "esrancia": [
+    10.2934946,
+    123.9018183
+  ],
+  "dfa": [
+    10.3038657,
+    123.911366
+  ],
+  "plaza independencia": [
+    10.2940335,
+    123.9049287
+  ],
+  "white gold house": [
+    10.3067791,
+    123.9100008
+  ],
+  "queen city memorial garden": [
+    10.3102965,
+    123.9129176
+  ],
+  "sm hypermarket": [
+    10.3358058,
+    123.9339704
+  ],
+  "cebu north bus termina": [
+    10.3109986,
+    123.9195629
+  ],
+  "uwell": [
+    10.2934946,
+    123.9018183
+  ],
+  "sioland supermarket": [
+    10.3128875,
+    123.8945143
+  ],
+  "st. joseph parish": [
+    10.3548168,
+    123.9125983
+  ],
+  "un. avenue": [
+    10.311996,
+    123.8853993
+  ],
+  "total gas station": [
+    10.311585,
+    123.9220959
+  ],
+  "prince warehouse club mandaue": [
+    10.3061073,
+    123.913761
+  ],
+  "m.j. cuenco ave": [
+    10.3113393,
+    123.9092808
+  ],
+  "cpils": [
+    10.3027975,
+    123.9063072
+  ],
+  "cebu metropolitan cathedral": [
+    10.2958264,
+    123.9028593
+  ],
+  "w.o. seno st": [
+    10.3171669,
+    123.8998374
+  ],
+  "mo2": [
+    10.2934946,
+    123.9018183
+  ],
+  "s&r membership shopping": [
+    10.3203994,
+    123.9098104
+  ],
+  "cebu doctors university": [
+    10.3144626,
+    123.8919345
+  ],
+  "a. soriano ave": [
+    10.3082485,
+    123.9117255
+  ],
+  "mandaue city college": [
+    10.3439044,
+    123.9174419
+  ],
+  "new mandaue city public market": [
+    10.2920377,
+    123.8978143
+  ],
+  "jose l briones ave": [
+    10.3105421,
+    123.9039847
+  ],
+  "university of the visayas (mandaue)": [
+    10.2992325,
+    123.901194
+  ],
+  "umapad": [
+    10.3345337,
+    123.9609737
+  ],
+  "un. ave": [
+    10.311996,
+    123.8853993
+  ],
+  "pusok": [
+    10.3188409,
+    123.9719781
+  ],
+  "marina mall": [
+    10.2968036,
+    123.8998867
+  ],
+  "mepz 1": [
+    10.3155118,
+    123.9785663
+  ],
+  "ibo": [
+    10.3310497,
+    123.9809736
+  ],
+  "punta engano rd": [
+    10.3127039,
+    124.0204885
+  ],
+  "mactan shrine": [
+    10.2878942,
+    123.8916346
+  ],
+  "lapulapu monument": [
+    10.2745629,
+    123.9162425
+  ],
+  "shanrila's mactan resort & spa": [
+    10.2871876,
+    123.9990446
+  ],
+  "cebu paradive resort": [
+    10.3139805,
+    123.8946031
+  ],
+  "be resort": [
+    10.2891438,
+    124.0065127
+  ],
+  "cebu sea world": [
+    10.3069446,
+    123.8762325
+  ],
+  "amisa residences": [
+    10.3077778,
+    123.8797444
+  ],
+  "hilton resort": [
+    10.3139805,
+    123.8946031
+  ]
+}
